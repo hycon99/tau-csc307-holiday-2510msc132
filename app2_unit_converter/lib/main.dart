@@ -17,19 +17,19 @@ class SmartCalcApp extends StatelessWidget {
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal),
       ),
-      home: const DefaultTabController(
+      home: DefaultTabController(
         length: 2,
         child: Scaffold(
           appBar: AppBar(
-            title: Text('Smart Calculator'),
-            bottom: TabBar(
+            title: const Text('Smart Calculator'),
+            bottom: const TabBar(
               tabs: [
                 Tab(icon: Icon(Icons.straighten), text: 'Unit Converter'),
                 Tab(icon: Icon(Icons.school_outlined), text: 'CGPA'),
               ],
             ),
           ),
-          body: TabBarView(
+          body: const TabBarView(
             children: [
               UnitConverterScreen(),
               CgpaScreen(),

@@ -39,7 +39,6 @@ class Student {
     return (parts.first[0] + second).toUpperCase();
   }
 
-  // TODO: edit the email, phone, location and GitHub values below.
   static const Student sample = Student(
     fullName: 'Muritala Fawas Ayomide',
     matricNo: '25/10MSC132',
@@ -52,22 +51,22 @@ class Student {
       ContactInfo(
         icon: Icons.email_outlined,
         label: 'Email',
-        value: 'your.email@example.com',
+        value: 'muritala.fawas.2611@st.tau.edu.ng',
       ),
       ContactInfo(
         icon: Icons.phone_outlined,
         label: 'Phone',
-        value: '+234 800 000 0000',
+        value: '08165845903',
       ),
       ContactInfo(
         icon: Icons.location_on_outlined,
         label: 'Location',
-        value: 'Nigeria',
+        value: 'Rivers State',
       ),
       ContactInfo(
         icon: Icons.code,
         label: 'GitHub',
-        value: 'github.com/your-username',
+        value: 'github.com/hycon99',
       ),
     ],
   );
