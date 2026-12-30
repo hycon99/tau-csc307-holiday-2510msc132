@@ -5,7 +5,7 @@
 | **Full name** | Muritala Fawas Ayomide |
 | **Matric no.** | 25/10MSC132 |
 | **Department / Level** | Computer Science, 300 Level |
-| **Flutter version** | `FLUTTER_VERSION_HERE` (output of `flutter --version`) |
+| **Flutter version** | 3.50.4 (stable), Dart 3.14.4 |
 
 ## Apps
 
@@ -27,19 +27,18 @@
 
 ## How to run
 
-```bash
-cd app1_profile_card      # or app2_..., app3_..., app4_...
-flutter pub get
-flutter run
-```
+Tested with Flutter 3.50.4 (stable). Each app is a separate Flutter project, so run it from inside its own folder:
+
+    cd app1_profile_card      # or app2_..., app3_..., app4_...
+    flutter pub get
+    flutter run
 
 ## Tests
 
-```bash
-cd app2_unit_converter && flutter test    # unit converter + CGPA logic tests
-```
+    cd app2_unit_converter
+    flutter test
 
-Each app also has its own `test/widget_test.dart`.
+This runs the unit converter and CGPA logic tests. Each app also has its own `test/widget_test.dart`.
 
 ## Project structure
 
